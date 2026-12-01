@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RAY OS Desktop</string>
+    <string name="desktop_label">Desktop</string>
+    <string name="start">Start</string>
+    <string name="search">Search apps, inputs and settings</string>
+    <string name="all_apps">All apps</string>
+    <string name="power">Power</string>
+    <string name="notifications">Notifications</string>
+    <string name="quick_settings">Quick settings</string>
+    <string name="settings">Settings</string>
+    <string name="connected">Connected</string>
+    <string name="no_signal">No signal</string>
+    <string name="launching">Launching</string>
+</resources>

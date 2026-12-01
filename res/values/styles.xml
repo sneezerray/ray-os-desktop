@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="DeckTheme" parent="android:style/Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@color/bg_deep</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:textColorPrimary">@color/txt_primary</item>
+        <item name="android:textColorSecondary">@color/txt_secondary</item>
+        <item name="android:colorAccent">@color/win_accent</item>
+        <item name="android:navigationBarColor">@color/bg_deep</item>
+        <item name="android:statusBarColor">@color/bg_deep</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowAnimationStyle">@style/DeckWindowAnim</item>
+    </style>
+    <style name="DeckWindowAnim">
+        <item name="android:windowEnterAnimation">@anim/window_in</item>
+        <item name="android:windowExitAnimation">@anim/window_out</item>
+    </style>
+    <style name="DeckText">
+        <item name="android:textColor">@color/txt_primary</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+</resources>
