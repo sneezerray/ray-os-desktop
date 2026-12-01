@@ -38,6 +38,7 @@ public class DesktopActivity extends Activity {
     private FrameLayout startMenu, notifPanel, quickPanel, searchPanel;
     private TextView clock, date, weather, wifiLabel;
     private LinearLayout notifList, taskbarPinned;
+    private DesktopNewsWidget desktopNewsWidget;
     private List<String> notifications = new ArrayList<>();
     private List<AppDiscovery.AppInfo> apps = new ArrayList<>();
     private final Handler handler = new Handler();
@@ -67,6 +68,15 @@ public class DesktopActivity extends Activity {
         applyWallpaper();
 
         root.addView(buildDesktopIcons(), new FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
+
+        desktopNewsWidget = new DesktopNewsWidget(this);
+        FrameLayout.LayoutParams nwLp = new FrameLayout.LayoutParams(Theme.dp(this, 360), FrameLayout.LayoutParams.WRAP_CONTENT);
+        nwLp.gravity = Gravity.TOP | Gravity.RIGHT;
+        nwLp.topMargin = Theme.dp(this, 20);
+        nwLp.rightMargin = Theme.dp(this, 20);
+        nwLp.bottomMargin = Theme.dp(this, 80);
+        desktopNewsWidget.setLayoutParams(nwLp);
+        root.addView(desktopNewsWidget);
 
         windowLayer = new FrameLayout(this);
         root.addView(windowLayer, new FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));

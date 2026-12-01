@@ -19,7 +19,7 @@ echo "[2/6] linking resources + manifest"
 "$AAPT2" link -o build/linked.apk -I "$AJ" --manifest AndroidManifest.xml \
     -R build/compiled.zip --java build/gen \
     --min-sdk-version 31 --target-sdk-version 33 \
-    --version-code 2 --version-name 1.1.0 --auto-add-overlay
+    --version-code 3 --version-name 1.1.2 --auto-add-overlay
 
 echo "[3/6] compiling java"
 find src build/gen -name '*.java' > build/sources.txt
